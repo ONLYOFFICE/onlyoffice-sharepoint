@@ -52,9 +52,9 @@ You connect [ONLYOFFICE Docs](https://www.onlyoffice.com/docs), deploy a lightwe
 
 You will need an instance of ONLYOFFICE Docs (Document Server) that is resolvable and connectable both from SharePoint and any end clients. ONLYOFFICE Document Server must also be able to POST to SharePoint directly.
 
-### ☁️ Option 1: ONLYOFFICE Docs Cloud
+### ☁️ Option 1: ONLYOFFICE Docs Connect (Cloud)
 
-No installation needed — just [register here](https://www.onlyoffice.com/docs-registration) and get instant access. Your registration email includes all required connection details.
+No installation needed — [get started here](https://www.onlyoffice.com/signup).
 
 ### 🏠 Option 2: Self-hosted ONLYOFFICE Docs
 
@@ -62,7 +62,7 @@ Install ONLYOFFICE Docs on your own infrastructure for full control. You have tw
 
 * **Community Edition (Free)**: Ideal for small teams and personal use.
   * The **recommended** installation method is [Docker](https://github.com/onlyoffice/Docker-DocumentServer).
-  * To install it on Debian, Ubuntu, or other derivatives, click [here](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx).
+  * To install it on Debian, Ubuntu, or other derivatives, click [here](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu).
 * **Enterprise Edition**: Provides scalability for larger organizations. To install, click [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
@@ -126,7 +126,7 @@ There are two ways to compile ONLYOFFICE solution for SharePoint:
 
 ## How it works
 
-* User navigates to a document within SharePoint and selects the **Edit in ONLYOFFICE action** on context menu or ribbon.
+* User navigates to a document within SharePoint and selects the **Open in ONLYOFFICE action** on context menu or ribbon.
 * SharePoint ONLYOFFICE solution makes a request to the editor page (URL of the form: `/_layouts/15/Onlyoffice/editorPage.aspx?SPListItemId={ItemId}&SPListURLDir={ListUrlDir}&action=track`).
 * SharePoint ONLYOFFICE solution prepares a JSON object with the following properties:
   * **url** - the URL that ONLYOFFICE Document Server uses to download the document;
@@ -156,7 +156,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubSharePoint#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubSharePoint#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubSharePoint)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubSharePoint)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
